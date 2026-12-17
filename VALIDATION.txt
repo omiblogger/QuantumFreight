@@ -1,0 +1,12 @@
+........                                                                 [100%]
+8 passed, 1 skipped in 0.44s
+Independent NumPy QAOA mathematics — NOT Qiskit/Aer execution
+Exact classical optimum: 101010 {'cost': 3150.0, 'co2': 543.0, 'days': 10.0, 'sla': 100.0, 'conflicts': 0, 'score': 3354.3, 'feasible': True}
+Uniform feasible: 0.28125 Uniform optimum: 0.015625
+Reference ideal feasible probability: 0.9271369821073763
+Reference ideal optimum probability: 0.1321900385592243
+Reference angles: [ 0.91212878  0.88703491 -0.90503305  1.87936297]
+Probability normalization: 1.0000000000000007
+Python syntax compilation passed.
+
+Qiskit/Aer and Streamlit unavailable in build environment. pip install failed due to DNS/network; Qiskit tests skipped. No GUI or real Aer execution verified. Install approved dependencies and run tests + smoke_demo.py before demo.
